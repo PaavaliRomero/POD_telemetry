@@ -260,9 +260,9 @@ It shows ESP-IDF logs and the UART traffic the ESP32 sends to the STM32.
 
 Example of a boot sequence (format, not a captured log):
 
-![Terminal sequence part 1](assets/Terminal Bluethoot1.jpeg)
+![Terminal sequence part 1](assets/TerminalBluethoot1.jpeg)
 
-![Terminal sequence part 2](assets/Terminal Bluethoot2.jpeg)
+![Terminal sequence part 2](assets/TerminalBluethoot2.jpeg)
 
 ---
 
