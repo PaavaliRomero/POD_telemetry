@@ -10,6 +10,9 @@ The device reports **roll and pitch only** (no yaw, no magnetometer). See the
 `stm32` branch of this repository for the sensor firmware and for the validation
 status of the angle measurements.
 
+
+![Prototype POD](/home/paavaliromero/Documentos/ESP_32/PODPryct/assets/PODFisico.jpeg)
+
 > **Prototype.** This is not a finished product. Some paths are built but still
 > pending hardware validation, and the OLED of the prototype does not work. See
 > [Validation status](#validation-status).
@@ -257,15 +260,9 @@ It shows ESP-IDF logs and the UART traffic the ESP32 sends to the STM32.
 
 Example of a boot sequence (format, not a captured log):
 
-```text
-I (312) POD_FSM: [BOOT] POD-9S build Nov 14 2026 17:00:00
-I (320) BLE_UART: BLE UART iniciado
-I (1500) BLE_UART: Cliente conectado
-I (1510) BLE_UART: Notificaciones: ON
-I (2000) POD_FSM: [HB]  STM32 alive
-I (2000) POD: TX:	STM:BATT
-I (2100) POD_FSM: [IMU] R=1.2 P=0.7 L=1 H=0 M=0 BLE=on
-```
+![Terminal sequence](/home/paavaliromero/Documentos/ESP_32/PODPryct/assets/Terminal Bluethoot1.jpeg)
+
+![Terminal sequence](/home/paavaliromero/Documentos/ESP_32/PODPryct/assets/Terminal Bluethoot2.jpeg)
 
 ---
 
