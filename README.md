@@ -258,7 +258,7 @@ It shows ESP-IDF logs and the UART traffic the ESP32 sends to the STM32.
 | `TX: STM:…` | Raw UART transmission (tag `POD`) |
 | `[??] '…'` | Unexpected message from the STM32 |
 
-Example of a boot sequence (format, not a captured log):
+Example of a boot sequence:
 
 ![Terminal sequence part 1](assets/TerminalBluethoot1.jpeg)
 
