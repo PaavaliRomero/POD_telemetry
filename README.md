@@ -11,7 +11,7 @@ The device reports **roll and pitch only** (no yaw, no magnetometer). See the
 status of the angle measurements.
 
 
-![Prototype POD](/home/paavaliromero/Documentos/ESP_32/PODPryct/assets/PODFisico.jpeg)
+![Prototype POD](assets/PODFisico.jpeg)
 
 > **Prototype.** This is not a finished product. Some paths are built but still
 > pending hardware validation, and the OLED of the prototype does not work. See
@@ -260,9 +260,9 @@ It shows ESP-IDF logs and the UART traffic the ESP32 sends to the STM32.
 
 Example of a boot sequence (format, not a captured log):
 
-![Terminal sequence](/home/paavaliromero/Documentos/ESP_32/PODPryct/assets/Terminal Bluethoot1.jpeg)
+![Terminal sequence part 1](assets/Terminal Bluethoot1.jpeg)
 
-![Terminal sequence](/home/paavaliromero/Documentos/ESP_32/PODPryct/assets/Terminal Bluethoot2.jpeg)
+![Terminal sequence part 2](assets/Terminal Bluethoot2.jpeg)
 
 ---
 
